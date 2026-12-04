@@ -1,0 +1,58 @@
+IT Help Desk & Active Directory Home Lab
+
+## Project Overview
+This project simulates an enterprise IT environment to develop practical skills in Windows Server administration, Active Directory, and help desk troubleshooting.
+
+## Project Objectives
+- Configure a virtual Windows Server environment.
+- Install Active Directory Domain Services.
+- Manage employee accounts and security permissions.
+- Practice common IT support scenarios.
+- Document technical issues and resolutions.
+
+## Tools and Technologies
+- Oracle VirtualBox
+- Microsoft Windows Server
+- Active Directory (planned)
+- GitHub
+
+## Phase 1: Virtual Machine Configuration
+
+Created a virtual machine named DC01 with the following specifications:
+
+- RAM: 8 GB
+- CPU: 2 virtual processors
+- Storage: 80 GB
+
+![VM Configuration](screenshots/01-VM-Configuration.png)
+
+## Phase 2: Windows Server Installation
+
+Successfully installed Windows Server with Desktop Experience.
+
+![Server Installation](screenshots/02-Server-Installation.png)
+
+![Server Version](screenshots/03-Server-Version.png)
+
+## Troubleshooting Experience
+
+### Issue 1: Virtual Machine Black Screen
+- Problem: The virtual machine displayed a black screen during startup.
+- Troubleshooting: Checked virtualization, storage, boot settings, and ISO configuration.
+- Resolution: Reconfigured the virtual machine with the Windows Server installation ISO and successfully booted the installer.
+
+### Issue 2: Server Core Installation
+- Problem: Windows Server displayed the SConfig command-line menu instead of a graphical desktop.
+- Root Cause: Installed Server Core instead of Desktop Experience.
+- Resolution: Reinstalled Windows Server with Desktop Experience.
+- Verification: Successfully accessed the Server Manager dashboard.
+
+## Project Status
+- [x] VirtualBox installation
+- [x] Virtual machine configuration
+- [x] Windows Server installation
+- [x] Initial troubleshooting
+- [ ] Server configuration
+- [ ] Active Directory installation
+- [ ] Employee account management
+- [ ] Help desk troubleshooting scenarios
