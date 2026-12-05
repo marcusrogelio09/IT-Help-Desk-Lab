@@ -115,33 +115,6 @@ Successfully installed Windows Server with Desktop Experience.
 - [x] Incorrect client DNS server
 - [x] Active Directory error 1355
 - [x] Window 11 Home-to-Pro Upgrade
-
-_______________________________________________________________________________________________________________________________________________________________________________
-### Help Desk Ticket #001 — Forgotten Password
-
-| Field | Details |
-|---|---|
-| Employee | Alex Morgan |
-| Department | IT |
-| Workstation | PC01 |
-| Category | Account Management |
-| Priority | Medium |
-| Status | Resolved |
-
-**Issue:**  
-The employee was unable to sign in because they forgot their domain account password.
-
-**Resolution:**
-1. Located the employee account in Active Directory Users and Computers.
-2. Reset the employee's password.
-3. Required the employee to change their password at the next logon.
-4. Verified successful domain authentication on PC01 using Command Prompt.
-
-**Outcome:**  
-The employee successfully regained access to their workstation.
-
-**Skills demonstrated:** Active Directory administration, password management, domain authentication, and Help Desk ticket documentation.
-
 __________________________________________________________________________________________________________________________________________________________________________________________
 ## Help Desk Ticket #001 - Password Reset
 
@@ -260,6 +233,63 @@ Employee was unable to sign in to the domain workstation because her Active Dire
 - Domain authentication troubleshooting
 - Access restoration
 - Help Desk ticket documentation
+________________________________________________________________________________________________________________________________________________________________
+## Help Desk Ticket #004 - Shared Folder Access Troubleshooting
+
+**Employee:** Emily Park  
+**Department:** HR  
+**Workstation:** PC01  
+**Category:** File Access and Permissions  
+**Priority:** Medium  
+**Status:** Resolved
+
+### Issue
+Employee was unable to access the HR network shared folder despite having a valid domain account.
+
+### Investigation
+- Verified network connectivity between PC01 and DC01.
+- Tested SMB connectivity over TCP port 445.
+- Verified the HR share configuration using Get-SmbShare.
+- Reviewed SMB permissions using Get-SmbShareAccess.
+- Investigated employee security group membership using PowerShell.
+
+### Root Cause
+The employee was missing membership in the HR_Users Active Directory security group required to access the HR shared folder.
+
+### Resolution
+- Added Emily Park to the HR_Users security group.
+- Verified the updated group membership using PowerShell.
+- Refreshed the employee's security token by signing out and signing back in.
+- Successfully restored access to the HR network share.
+- Verified authorized read and write access.
+- Confirmed unauthorized access was blocked.
+
+### Evidence
+
+![Department Shared Folders](screenshots/40-Department-Shared-Folders.png)
+
+![HR Share Permissions](screenshots/41-HR-Share-Permissions.png)
+
+![HR NTFS Permissions](screenshots/42-HR-NTFS-Permissions.png)
+
+![Missing Group Membership](screenshots/43-HR-Missing-Group-Membership.png)
+
+![Group Membership Restored](screenshots/44-HR-Group-Membership-Restored.png)
+
+![Authorized Access](screenshots/45-HR-Authorized-Access.png)
+
+![Unauthorized Access Denied](screenshots/46-HR-Unauthorized-Access-Denied.png)
+
+### Skills Demonstrated
+- SMB file sharing
+- NTFS permissions
+- Role-based access control (RBAC)
+- Active Directory security groups
+- Network connectivity troubleshooting
+- PowerShell diagnostics
+- Principle of least privilege
+- Root cause analysis
+- Help Desk incident resolution
 _______________________________________________________________________________________________________________________________________________________________________________________________________
 ## Help Desk Ticket #005 - Automatic Network Drive Mapping
 
