@@ -261,3 +261,64 @@ HR employees needed automatic access to their department's shared folder without
 - Group Policy troubleshooting
 - Resource access automation
 _______________________________________________________________________________________________________________________________________________________________________________________________________
+## Help Desk Ticket #006 - Group Policy Restrictions
+
+**Employees:** Emily Park and Alex Morgan  
+**Departments:** HR and IT  
+**Workstation:** PC01  
+**Category:** Group Policy and Endpoint Security  
+**Priority:** Medium  
+**Status:** Resolved
+
+### Issue
+The organization required restrictions on Control Panel and Windows Settings for non-IT employees while allowing IT personnel to retain access for troubleshooting.
+
+### Implementation
+- Created a GPO named Company - Control Panel Restrictions.
+- Linked the GPO to the Company organizational unit.
+- Enabled Prohibit access to Control Panel and PC settings.
+- Configured security filtering for HR_Users, Finance_Users, and Sales_Users.
+- Preserved read-only GPO permissions for Authenticated Users.
+- Excluded IT_Users from policy application.
+
+### Verification
+- Refreshed Group Policy using gpupdate /force.
+- Verified that Emily Park was restricted from accessing Control Panel and Windows Settings.
+- Confirmed that Alex Morgan retained access to both applications.
+- Used gpresult /r /scope user to verify policy application.
+- Confirmed that the restriction policy was filtered out for Alex Morgan with Denied (Security).
+
+### Evidence
+
+![Control Panel Restrictions GPO](screenshots/54-Control-Panel-Restrictions-GPO.png)
+
+![Control Panel Restriction Policy](screenshots/55-Control-Panel-Restriction-Policy.png)
+
+![Security Filtering](screenshots/56-Control-Panel-Security-Filtering.png)
+
+![GPO Delegation](screenshots/57-Control-Panel-GPO-Delegation.png)
+
+![HR Control Panel Access Denied](screenshots/58-HR-Control-Panel-Access-Denied.png)
+
+![HR Policy Verification](screenshots/59-HR-Restriction-Policy-Verification.png)
+
+![IT Control Panel Access Allowed](screenshots/60-IT-Control-Panel-Access-Allowed.png)
+
+![IT Windows Settings Access Allowed](screenshots/61-IT-Windows-Settings-Access-Allowed.png)
+
+![IT Restriction Exclusion Verification](screenshots/62-IT-Restriction-Exclusion-Verification.png)
+
+### Skills Demonstrated
+- Group Policy administration
+- GPO security filtering
+- GPO delegation
+- Endpoint security management
+- Role-based access control
+- Group Policy troubleshooting
+- Policy application verification
+- Principle of least privilege
+
+### Testing Scope
+The policy was configured for HR, Finance, and Sales.
+Functional testing was performed using HR and IT employee accounts.
+__________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________________
