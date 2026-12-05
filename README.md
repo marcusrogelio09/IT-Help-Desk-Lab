@@ -32,6 +32,21 @@ The lab simulates a company with four departments, eight employee accounts, depa
 | Departments | IT, HR, Finance, Sales |
 | Employee Accounts | 8 |
 | Security Groups | 4 |
+## Network Architecture
+
+```mermaid
+flowchart TD
+    A["Host Computer - VirtualBox"] --> B["IT-Lab-Network - 192.168.100.0/24"]
+    B --> C["DC01 - Windows Server<br/>192.168.100.10<br/>AD DS, DNS, GPO, SMB"]
+    B --> D["PC01 - Windows 11 Pro<br/>192.168.100.20"]
+    C --> E["Active Directory - itlab.test"]
+    E --> F["Company OU"]
+    F --> G["IT - IT_Users"]
+    F --> H["HR - HR_Users"]
+    F --> I["Finance - Finance_Users"]
+    F --> J["Sales - Sales_Users"]
+```
+
 
 ## Help Desk Scenarios
 
