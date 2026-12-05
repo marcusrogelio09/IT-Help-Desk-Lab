@@ -62,3 +62,29 @@ Successfully installed Windows Server with Desktop Experience.
 - [x] Incorrect client DNS server
 - [x] Active Directory error 1355
 - [x] Window 11 Home-to-Pro Upgrade
+
+
+### Help Desk Ticket #001 — Forgotten Password
+
+| Field | Details |
+|---|---|
+| Employee | Alex Morgan |
+| Department | IT |
+| Workstation | PC01 |
+| Category | Account Management |
+| Priority | Medium |
+| Status | Resolved |
+
+**Issue:**  
+The employee was unable to sign in because they forgot their domain account password.
+
+**Resolution:**
+1. Located the employee account in Active Directory Users and Computers.
+2. Reset the employee's password.
+3. Required the employee to change their password at the next logon.
+4. Verified successful domain authentication on PC01 using Command Prompt.
+
+**Outcome:**  
+The employee successfully regained access to their workstation.
+
+**Skills demonstrated:** Active Directory administration, password management, domain authentication, and Help Desk ticket documentation.
