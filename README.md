@@ -52,7 +52,13 @@ Successfully installed Windows Server with Desktop Experience.
 - [x] Virtual machine configuration
 - [x] Windows Server installation
 - [x] Initial troubleshooting
-- [ ] Server configuration
-- [ ] Active Directory installation
-- [ ] Employee account management
-- [ ] Help desk troubleshooting scenarios
+- [x] Server configuration
+- [x] Active Directory installation
+- [x] Employee account management
+- [x] Help desk troubleshooting scenarios
+- [x] VirtualBox UEFI black screen
+- [x] TPM 2.0 and Secure Boot Installation requirements
+- [x] Domain controller DHCP misconfiguration
+- [x] Incorrect client DNS server
+- [x] Active Directory error 1355
+- [x] Window 11 Home-to-Pro Upgrade
