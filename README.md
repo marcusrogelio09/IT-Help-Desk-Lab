@@ -162,3 +162,50 @@ Employee was unable to sign in after exceeding the allowed number of incorrect p
 - Account security management
 - Help Desk ticket documentation
 _______________________________________________________________________________________________________________________________________________________________________________________________________
+
+## Help Desk Ticket #003 - Disabled Account Troubleshooting
+
+**Employee:** Emily Park  
+**Department:** HR  
+**Workstation:** PC01  
+**Category:** Account Management  
+**Priority:** Medium  
+**Status:** Resolved
+
+### Issue
+Employee was unable to sign in to the domain workstation because her Active Directory account was disabled.
+
+### Investigation
+- Reproduced the employee's login error on PC01.
+- Investigated the account using PowerShell.
+- Confirmed that the account was disabled rather than locked out.
+
+### Resolution
+- Located the employee in Active Directory Users and Computers.
+- Re-enabled the account as part of an authorized lab simulation.
+- Verified the account status using PowerShell.
+- Confirmed successful domain login using the whoami command.
+
+### Evidence
+
+![Employee Account Disabled](screenshots/34-Employee-Account-Disabled.png)
+
+![Disabled Account Login Error](screenshots/35-Disabled-Account-Login-Error.png)
+
+![Disabled Account Diagnosis](screenshots/36-Disabled-Account-Diagnosis.png)
+
+![Employee Account Enabled](screenshots/37-Employee-Account-Enabled.png)
+
+![Enabled Account Verification](screenshots/38-Enabled-Account-Verification.png)
+
+![Employee Login Restored](screenshots/39-Employee-Login-Restored.png)
+
+### Skills Demonstrated
+- Active Directory user account management
+- PowerShell troubleshooting
+- Account status verification
+- Domain authentication troubleshooting
+- Access restoration
+- Help Desk ticket documentation
+
+_______________________________________________________________________________________________________________________________________________________________________________________________________
