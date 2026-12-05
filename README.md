@@ -6,6 +6,21 @@ Designed and implemented a virtual enterprise IT environment to develop hands-on
 
 The lab simulates a company with four departments, eight employee accounts, department-specific security groups, and centralized Group Policy management.
 
+## Table of Contents
+
+- [Technologies Used](#technologies-used)
+- [Lab Environment](#lab-environment)
+- [Network Architecture](#network-architecture)
+- [Help Desk Scenarios](#help-desk-scenarios)
+- [Infrastructure Setup](#phase-1-virtual-machine-configuration)
+- [Troubleshooting Experience](#troubleshooting-experience)
+- [Ticket 001 - Password Reset](#help-desk-ticket-001---password-reset)
+- [Ticket 002 - Account Lockout](#help-desk-ticket-002---account-lockout-and-unlock)
+- [Ticket 003 - Disabled Account](#help-desk-ticket-003---disabled-account-troubleshooting)
+- [Ticket 004 - Shared Folder Access](#help-desk-ticket-004---shared-folder-access-troubleshooting)
+- [Ticket 005 - Network Drive Mapping](#help-desk-ticket-005---automatic-network-drive-mapping)
+- [Ticket 006 - Group Policy Restrictions](#help-desk-ticket-006---group-policy-restrictions)
+
 ## Technologies Used
 
 - Oracle VirtualBox
