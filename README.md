@@ -86,7 +86,139 @@ Successfully installed Windows Server with Desktop Experience.
 ![Server Installation](screenshots/02-Server-Installation.png)
 
 ![Server Version](screenshots/03-Server-Version.png)
+## Phase 3: Server and Network Configuration
 
+Configured the domain controller with a static IP address and a dedicated VirtualBox NAT Network.
+
+- Server hostname: DC01
+- Network name: IT-Lab-Network
+- IP address: 192.168.100.10
+- Subnet mask: 255.255.255.0
+- Default gateway: 192.168.100.1
+- DNS server: 192.168.100.10
+
+### Evidence
+
+![Server Rename](screenshots/04-Server-Rename.png)
+
+![Initial Network Configuration](screenshots/05-Network-Before-Configuration.png)
+
+![NAT Network Configuration](screenshots/06-NAT-Network-Configuration.png)
+
+![Static IP Configuration](screenshots/07-Static-IP-Configuration.png)
+
+![Network Connectivity Test](screenshots/08-Network-Connectivity-Test.png)
+
+## Phase 4: Active Directory and DNS Installation
+
+Installed Active Directory Domain Services and promoted DC01 to a domain controller.
+
+- Created a new Active Directory forest.
+- Configured the domain as itlab.test.
+- Configured the NetBIOS domain name as ITLAB.
+- Installed and configured DNS services.
+- Verified Active Directory functionality.
+
+### Evidence
+
+![AD DS Installation](screenshots/09-ADDS-Installation.png)
+
+![Forest Configuration](screenshots/10-Forest-Configuration.png)
+
+![Domain Controller Options](screenshots/11-Domain-Controller-Options.png)
+
+![AD Configuration Verification](screenshots/12-AD-Configuration-Verification.png)
+
+![Active Directory Verification](screenshots/13-Active-Directory-Verification.png)
+
+## Phase 5: Organizational Units and User Accounts
+
+Created a simulated enterprise organizational structure within Active Directory.
+
+| Department | Employees |
+|---|---|
+| IT | Alex Morgan, Daniel Kim |
+| HR | Sarah Chen, Emily Park |
+| Finance | James Lee, Olivia Tan |
+| Sales | Michael Wong, Jessica Lin |
+
+- Created a parent organizational unit named Company.
+- Created four departmental organizational units.
+- Created eight fictional employee accounts.
+- Required employees to change their passwords at their next login.
+
+### Evidence
+
+![Organizational Units](screenshots/14-Organizational-Units.png)
+
+![Employee Account Creation](screenshots/15-Employee-Account-Creation.png)
+
+![HR User Accounts](screenshots/16-HR-User-Accounts.png)
+
+![Finance User Accounts](screenshots/17-Finance-User-Accounts.png)
+
+![Sales User Accounts](screenshots/18-Sales-User-Accounts.png)
+
+## Phase 6: Security Group Configuration
+
+Created four Global Security groups to support department-based access management.
+
+- IT_Users
+- HR_Users
+- Finance_Users
+- Sales_Users
+
+These groups were used to manage resource permissions and Group Policy targeting.
+
+### Evidence
+
+![Security Group Membership](screenshots/19-Security-Group-Membership.png)
+
+## Phase 7: Windows 11 Client Configuration
+
+Created a Windows 11 Pro virtual workstation to simulate an employee computer.
+
+| Component | Configuration |
+|---|---|
+| Hostname | PC01 |
+| Operating System | Windows 11 Pro |
+| RAM | 8 GB |
+| CPU | 2 virtual processors |
+| Storage | 80 GB |
+| IP Address | 192.168.100.20 |
+| Subnet Mask | 255.255.255.0 |
+| Default Gateway | 192.168.100.1 |
+| DNS Server | 192.168.100.10 |
+
+### Evidence
+
+![Client VM Configuration](screenshots/20-Client-VM-Configuration.png)
+
+![Windows 11 Installation](screenshots/21-Windows11-Installation.png)
+
+![Windows 11 Verification](screenshots/22-Windows11-Installation-Verification.png)
+
+![Client Computer Rename](screenshots/23-Client-Computer-Rename.png)
+
+![Client Static IP Configuration](screenshots/24-Client-Static-IP-Configuration.png)
+
+## Phase 8: Active Directory Domain Join
+
+Connected PC01 to the Active Directory domain.
+
+- Verified network connectivity between PC01 and DC01.
+- Configured the client to use the domain controller as its DNS server.
+- Troubleshot DNS and domain discovery issues.
+- Successfully joined PC01 to the itlab.test domain.
+- Prepared the workstation for simulated Help Desk incidents.
+
+### Evidence
+
+![Client Network Connectivity Test](screenshots/25-Client-Network-Connectivity-Test.png)
+
+![Successful Domain Join](screenshots/26-Successful-Domain-Join.png)
+
+---
 ## Troubleshooting Experience
 
 ### Issue 1: Virtual Machine Black Screen
