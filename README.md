@@ -1,20 +1,58 @@
-IT Help Desk & Active Directory Home Lab
+# IT Help Desk & Active Directory Home Lab
 
 ## Project Overview
-This project simulates an enterprise IT environment to develop practical skills in Windows Server administration, Active Directory, and help desk troubleshooting.
+
+Designed and implemented a virtual enterprise IT environment to develop hands-on experience in IT support, Windows Server administration, Active Directory, network troubleshooting, and endpoint management.
+
+The lab simulates a company with four departments, eight employee accounts, department-specific security groups, and centralized Group Policy management.
+
+## Technologies Used
+
+- Oracle VirtualBox
+- Windows Server
+- Windows 11 Pro
+- Active Directory Domain Services (AD DS)
+- DNS
+- Group Policy Management
+- PowerShell
+- SMB File Sharing
+- NTFS Permissions
+- TCP/IP Networking
+
+## Lab Environment
+
+| Component | Configuration |
+|---|---|
+| Domain Controller | DC01 |
+| Client Workstation | PC01 |
+| Domain | itlab.test |
+| Network | 192.168.100.0/24 |
+| Server IP | 192.168.100.10 |
+| Client IP | 192.168.100.20 |
+| Departments | IT, HR, Finance, Sales |
+| Employee Accounts | 8 |
+| Security Groups | 4 |
+
+## Help Desk Scenarios
+
+| Ticket | Scenario | Status |
+|---|---|---|
+| #001 | Employee Password Reset | Resolved |
+| #002 | Account Lockout and Unlock | Resolved |
+| #003 | Disabled Account Troubleshooting | Resolved |
+| #004 | Shared Folder Access Troubleshooting | Resolved |
+| #005 | Automatic Network Drive Mapping | Resolved |
+| #006 | Group Policy Restrictions | Resolved |
 
 ## Project Objectives
-- Configure a virtual Windows Server environment.
-- Install Active Directory Domain Services.
-- Manage employee accounts and security permissions.
-- Practice common IT support scenarios.
-- Document technical issues and resolutions.
 
-## Tools and Technologies
-- Oracle VirtualBox
-- Microsoft Windows Server
-- Active Directory (planned)
-- GitHub
+- Build and administer an Active Directory environment.
+- Simulate real-world Help Desk incidents.
+- Diagnose authentication and network access issues.
+- Implement role-based access control.
+- Automate resource deployment using Group Policy.
+- Document troubleshooting procedures and resolutions.
+  _______________________________________________________________________________________________________________________________________
 
 ## Phase 1: Virtual Machine Configuration
 
