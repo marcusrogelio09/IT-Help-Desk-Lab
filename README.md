@@ -207,5 +207,57 @@ Employee was unable to sign in to the domain workstation because her Active Dire
 - Domain authentication troubleshooting
 - Access restoration
 - Help Desk ticket documentation
+_______________________________________________________________________________________________________________________________________________________________________________________________________
+## Help Desk Ticket #005 - Automatic Network Drive Mapping
 
+**Employee:** Emily Park  
+**Department:** HR  
+**Workstation:** PC01  
+**Category:** Group Policy and Resource Access  
+**Priority:** Medium  
+**Status:** Resolved
+
+### Issue
+HR employees needed automatic access to their department's shared folder without manually entering the network path.
+
+### Implementation
+- Created a Group Policy Object named HR - Network Drive Mappings.
+- Linked the GPO to the HR organizational unit.
+- Configured Group Policy Preferences for automatic drive mapping.
+- Assigned drive letter H: to the HR network share.
+- Configured the Replace action and automatic removal when the policy no longer applies.
+- Configured item-level targeting using the HR_Users security group.
+
+### Verification
+- Refreshed Group Policy using gpupdate /force.
+- Confirmed automatic H: drive mapping for Emily Park.
+- Verified the network share connection using net use.
+- Verified applied Group Policy using gpresult /r /scope user.
+- Confirmed that Alex Morgan from IT did not receive the HR network drive.
+
+### Evidence
+
+![HR Drive Mapping GPO](screenshots/47-HR-Drive-Mapping-GPO.png)
+
+![Drive Mapping Configuration](screenshots/48-HR-Drive-Mapping-Configuration.png)
+
+![Item-Level Targeting](screenshots/49-HR-Drive-Mapping-Targeting.png)
+
+![HR Network Drive Mapped](screenshots/50-HR-Network-Drive-Mapped.png)
+
+![Network Drive Verification](screenshots/51-Network-Drive-Verification.png)
+
+![Group Policy Verification](screenshots/52-HR-Group-Policy-Verification.png)
+
+![Unauthorized Drive Mapping Test](screenshots/53-Unauthorized-Drive-Mapping-Test.png)
+
+### Skills Demonstrated
+- Group Policy Management
+- Group Policy Preferences
+- Automatic network drive mapping
+- Item-level targeting
+- Organizational unit management
+- Security group-based resource deployment
+- Group Policy troubleshooting
+- Resource access automation
 _______________________________________________________________________________________________________________________________________________________________________________________________________
