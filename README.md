@@ -119,3 +119,46 @@ Employee forgot their Active Directory password and could not sign in.
 - Help Desk troubleshooting
 - Technical documentation
 _________________________________________________________________________________________________________________________________________________________________________________________________
+## Help Desk Ticket #002 - Account Lockout and Unlock
+
+**Employee:** Alex Morgan  
+**Department:** IT  
+**Workstation:** PC01  
+**Category:** Account Management  
+**Priority:** Medium  
+**Status:** Resolved
+
+### Issue
+Employee was unable to sign in after exceeding the allowed number of incorrect password attempts.
+
+### Investigation
+- Configured a domain account lockout threshold of 5 invalid attempts.
+- Configured a lockout duration of 15 minutes.
+- Identified the locked account using PowerShell.
+
+### Resolution
+- Located the employee in Active Directory Users and Computers.
+- Unlocked the employee's account.
+- Verified the account lockout status using PowerShell.
+- Confirmed successful employee login without resetting the password.
+
+### Evidence
+
+![Account Lockout Policy](screenshots/29-Account-Lockout-Policy.png)
+
+![Employee Account Lockout](screenshots/30-Employee-Account-Lockout.png)
+
+![Identify Locked Account](screenshots/31-Identify-Locked-Account.png)
+
+![Employee Account Unlock](screenshots/32-Employee-Account-Unlock.png)
+
+![Account Access Restored](screenshots/33-Account-Access-Restored.png)
+
+### Skills Demonstrated
+- Group Policy Management
+- Active Directory administration
+- Account lockout troubleshooting
+- PowerShell administration
+- Account security management
+- Help Desk ticket documentation
+_______________________________________________________________________________________________________________________________________________________________________________________________________
